@@ -1,0 +1,5 @@
+{
+  "name": "BatteryCare Support",
+  "description": "A comprehensive support and service management app for vehicle battery issues, featuring real-time tracking, chat support, and service history.",
+  "requestFramePermissions": ["geolocation"]
+}
